@@ -2,7 +2,7 @@ import { useState } from "react";
 import reactLogo from "@/assets/react.svg";
 import wxtLogo from "/wxt.svg";
 import { Button } from "@/components/ui/button";
-// import StreamdownExample from "@/components/ui/streamdown-exmaple";
+import StreamdownExample from "@/components/ui/streamdown-exmaple";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -17,8 +17,7 @@ function App() {
           <img src={reactLogo} className="h-8 w-auto" alt="React logo" />
         </a>
       </div>
-      // TODO: uncomment this to see the bug
-      {/* <StreamdownExample /> */}
+      <StreamdownExample />
 
       <h1 className="text-xl font-semibold text-center text-gray-800">
         WXT + React
