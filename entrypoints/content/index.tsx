@@ -11,7 +11,7 @@ export default defineContentScript({
       position: "modal",
       onMount: (container, shadow, shadowHost) => {
         const wrapper = document.createElement('div')
-        wrapper.className = 'text-base antialiased font-sans z-[2147483647]'
+        wrapper.className = 'antialiased font-sans z-[2147483647]'
         container.append(wrapper)
 
         const root = ReactDOM.createRoot(wrapper)
